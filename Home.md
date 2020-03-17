@@ -7,6 +7,7 @@ Proposed approach:
 
 ## CORD-19 dataset content
 * Commercial use subset (includes PMC content) -- 9000 papers, 186Mb
+    * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/sample_comm_use.json)
 * Non-commercial use subset (includes PMC content) -- 1973 papers, 36Mb
 * PMC custom license subset -- 1426 papers, 19Mb
 * bioRxiv/medRxiv subset (pre-prints that are not peer reviewed) -- 803 papers, 13Mb
