@@ -5,3 +5,10 @@ Proposed approach:
 2) Convert FHIR R4 resources to RDF using the [FHIR to RDF converter](https://github.com/BD2KOnFHIR/fhirtordf)
 3) Load resulting RDF into into a SPARQL Endpoint (target host at the moment: https://graph.fhircat.org/graphdb)
 
+## CORD-19 dataset content
+* Commercial use subset (includes PMC content) -- 9000 papers, 186Mb
+* Non-commercial use subset (includes PMC content) -- 1973 papers, 36Mb
+* PMC custom license subset -- 1426 papers, 19Mb
+* bioRxiv/medRxiv subset (pre-prints that are not peer reviewed) -- 803 papers, 13Mb
+
+
