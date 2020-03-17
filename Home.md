@@ -9,7 +9,10 @@ Proposed approach:
 * Commercial use subset (includes PMC content) -- 9000 papers, 186Mb
     * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/sample_comm_use.json)
 * Non-commercial use subset (includes PMC content) -- 1973 papers, 36Mb
+    * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/sample_noncomm_use.json)
 * PMC custom license subset -- 1426 papers, 19Mb
+    * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/sample_pmc_custom_license.json)
 * bioRxiv/medRxiv subset (pre-prints that are not peer reviewed) -- 803 papers, 13Mb
+    * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/sample_biorxiv_medrxiv.json)
 
 
