@@ -86,3 +86,79 @@ ARDS	283
 respiratory tract infections	280
 
 ```
+
+## Top Medication Instances
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+select ?textvalue (count(?textvalue) AS ?count) where { 
+	?s rdf:type fhir:Medication .
+    ?s fhir:Medication.code ?code .
+    ?code fhir:CodeableConcept.coding ?coding .
+    ?coding fhir:Coding.code ?codingcode .
+    ?codingcode fhir:value ?codingcodevalue  .
+    ?coding fhir:Coding.system ?codingsystem .
+    ?codingsystem fhir:value ?codingsystemvalue .
+    ?code fhir:CodeableConcept.text ?text .
+    ?text fhir:value ?textvalue .
+    
+} group by ?textvalue order by DESC(?count)
+
+```
+
+```csv
+?textvalue	?count
+Carbon Monoxide	1297
+Amino Acids	882
+Endopeptidases	652
+Peptide Hydrolases	444
+Immunoglobulin G	426
+Escherichia coli	417
+RNA	415
+fig allergenic extract	386
+rabies immune globulin, human	261
+Polysaccharides	236
+placebo	190
+Immunoglobulins	186
+Urban tradename	177
+Influenza virus vaccine	137
+Precise	136
+Cysteine	134
+Ferret brand of ferrous fumarate	133
+Serine	131
+inorganic phosphate	128
+Adenosine Triphosphate	125
+duck allergenic extract	119
+Chloroquine	118
+Mannose	111
+Sodium	110
+Ribavirin	104
+Zinc	103
+TRYPSIN	99
+Quercetin	97
+rabbit allergenic extract	94
+Sodium Chloride	88
+Calcium	87
+Oseltamivir	85
+Nitric Oxide	84
+Glycyrrhizic Acid	82
+Papain	81
+Tyrosine	80
+Niclosamide	79
+Antifungal Agents	71
+Saccharomyces cerevisiae	70
+Alanine	69
+Lactate	68
+Collagen	67
+Arginine	66
+Hydrogen	66
+Mucins	64
+Diethylstilbestrol	63
+Interferon Type II	63
+Leader	62
+Immunoglobulins, Intravenous	60
+Potassium	60
+
+
+```
