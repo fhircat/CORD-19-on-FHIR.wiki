@@ -1,4 +1,4 @@
-# Analysis of the [COORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research)
+# Analysis of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research)
 
 Proposed approach:
 1) Run documents through the [NLP2FHIR](https://github.com/BD2KOnFHIR/NLP2FHIR) pipeline, producing FHIR R4 resources descriptions.
