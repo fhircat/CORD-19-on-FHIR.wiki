@@ -36,6 +36,64 @@ select distinct ?codingsystemvalue ?codingcodevalue ?textvalue ?mcodingsystemval
 
 ```
 
+
+```tsv
+
+?codingsystemvalue	?codingcodevalue	?textvalue	?mcodingsystemvalue	?mcodingcodevalue	?mtextvalue
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"8217"	Phosphatidylinositols
+http://snomed.info/sct	"86406008"	HIV	http://www.nlm.nih.gov/research/umls/rxnorm	"8217"	Phosphatidylinositols
+http://snomed.info/sct	"48532005"	strains	http://www.nlm.nih.gov/research/umls/rxnorm	"8217"	Phosphatidylinositols
+http://snomed.info/sct	"19604005"	DCs	http://www.nlm.nih.gov/research/umls/rxnorm	"8217"	Phosphatidylinositols
+http://snomed.info/sct	"17231009"	Fvs	http://www.nlm.nih.gov/research/umls/rxnorm	"8217"	Phosphatidylinositols
+http://snomed.info/sct	"34014006"	virus infection	http://www.nlm.nih.gov/research/umls/rxnorm	"1091"	Arginine
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"1091"	Arginine
+http://snomed.info/sct	"25374005"	gastroenteritis	http://www.nlm.nih.gov/research/umls/rxnorm	"1091"	Arginine
+http://snomed.info/sct	"61071003"	hpi	http://www.nlm.nih.gov/research/umls/rxnorm	"1091"	Arginine
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"25374005"	gastroenteritis	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"61071003"	hpi	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"48532005"	strain	http://www.nlm.nih.gov/research/umls/rxnorm	"5531"	Hetastarch
+http://snomed.info/sct	"128241005"	hepatitis	http://www.nlm.nih.gov/research/umls/rxnorm	"5531"	Hetastarch
+http://snomed.info/sct	"31358003"	scat	http://www.nlm.nih.gov/research/umls/rxnorm	"33290"	phenol
+http://snomed.info/sct	"63650001"	cholera	http://www.nlm.nih.gov/research/umls/rxnorm	"220678"	Urban tradename
+http://snomed.info/sct	"63650001"	cholera	http://www.nlm.nih.gov/research/umls/rxnorm	"2427"	Cholera Vaccine
+http://snomed.info/sct	"63650001"	Cholera	http://www.nlm.nih.gov/research/umls/rxnorm	"2427"	Cholera Vaccine
+http://snomed.info/sct	"63650001"	Cholera	http://www.nlm.nih.gov/research/umls/rxnorm	"220678"	Urban tradename
+http://snomed.info/sct	"275498002"	respiratory tract infections	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"312154004"	infections	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"48532005"	strains	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"48532005"	strain	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"53648006"	Enterovirus	http://www.nlm.nih.gov/research/umls/rxnorm	"658"	Amino Acids
+http://snomed.info/sct	"396275006"	OAS	http://www.nlm.nih.gov/research/umls/rxnorm	"1014108"	Precise
+http://snomed.info/sct	"255049003"	Leukemia	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"38807002"	malignancy	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"129154003"	hematologic malignancy	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"40733004"	infectious	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"303011007"	neutropenia	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"86406008"	HIV	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"3445"	Dimercaprol
+http://snomed.info/sct	"34014006"	viral infection	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"111865007"	flavivirus infections	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"64572001"	disease	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"312154004"	infections	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"34014006"	viral infections	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"38362002"	dengue	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"6142004"	influenza	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"233604007"	pneumonia	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"40733004"	infection	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"64667001"	interstitial pneumonia	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"442696006"	influenza A(H1N1)	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"61071003"	hpi	http://www.nlm.nih.gov/research/umls/rxnorm	"217105"	Ferret brand of ferrous fumarate
+http://snomed.info/sct	"6142004"	influenza	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"233604007"	pneumonia	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"64667001"	interstitial pneumonia	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"442696006"	influenza A(H1N1)	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+http://snomed.info/sct	"61071003"	hpi	http://www.nlm.nih.gov/research/umls/rxnorm	"89886"	rabies immune globulin, human
+
+
+```
+
 ## Top Condition Instances
 
 ```sparql
