@@ -149,6 +149,28 @@ Potassium	60
 
 
 ```
+## List Procedure Instances
+
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+select ?textvalue (count(?textvalue) AS ?count) where { 
+	?s rdf:type fhir:Procedure .
+    ?s fhir:Procedure.code ?code .
+    ?code fhir:CodeableConcept.coding ?coding .
+    ?coding fhir:Coding.code ?codingcode .
+    ?codingcode fhir:value ?codingcodevalue  .
+    ?coding fhir:Coding.system ?codingsystem .
+    ?codingsystem fhir:value ?codingsystemvalue .
+    ?code fhir:CodeableConcept.text ?text .
+    ?text fhir:value ?textvalue .
+    
+} group by ?textvalue order by DESC(?count)
+
+
+```
+
 
 ## Counts on Condition Instances 
 
