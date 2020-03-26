@@ -1,3 +1,82 @@
+## Top Disease Instance
+
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type ?pmc_identifier ?text (count(?text) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .
+    FILTER (?pmc_type='Disease').
+    
+    
+} group by ?pmc_type ?pmc_identifier ?text order by DESC(?count)
+
+
+```
+
+
+
+```tsv
+?pmc_type	?pmc_identifier	?text	?count
+Disease	MESH:D007239	infection	99440
+Disease	MESH:D011014	pneumonia	17319
+Disease	MESH:D009369	cancer	14801
+Disease	MESH:D009369	tumor	14370
+Disease	MESH:D007249	inflammation	13101
+Disease	MESH:D001249	asthma	11206
+Disease	MESH:D005334	fever	10392
+Disease	MESH:D014777	viral infection	9773
+Disease	MESH:D012131	respiratory syndrome	7969
+Disease	MESH:D003967	diarrhea	7553
+Disease	MESH:D003141	infectious diseases	6781
+Disease	MESH:D003643	death	6594
+Disease	MESH:D008288	malaria	6210
+Disease	MESH:D014412	virus infection	6006
+Disease	MESH:D000163	AIDS	5023
+Disease	MESH:D012141	respiratory infections	4928
+Disease	MESH:D014777	viral infections	4729
+Disease	MESH:D064420	toxicity	4322
+Disease	MESH:D018805	sepsis	3962
+Disease	MESH:D012131	respiratory disease	3887
+Disease	MESH:D045169	acute respiratory syndrome	3812
+Disease	MESH:D064420	cytotoxicity	3536
+Disease	MESH:D003920	diabetes	3519
+Disease	MESH:C536528	LPS	3453
+Disease	MESH:D004660	encephalitis	3183
+Disease	MESH:D003711	demyelination	3117
+Disease	MESH:D012141	respiratory tract infections	3106
+Disease	MESH:D012131	respiratory illness	2934
+Disease	MESH:D018352	MERS-CoV infection	2931
+Disease	MESH:D007251	influenza infection	2921
+Disease	MESH:D003141	infectious disease	2841
+Disease	MESH:D009369	tumors	2834
+Disease	MESH:D001988	bronchiolitis	2793
+Disease	MESH:D012131	respiratory syndrome coronavirus	2760
+Disease	MESH:D015431	weight loss	2695
+Disease	MESH:D009103	multiple sclerosis	2694
+Disease	MESH:D012141	respiratory infection	2626
+Disease	MESH:D007251	influenza virus infection	2556
+Disease	MESH:D003371	cough	2337
+Disease	MESH:D001943	breast cancer	2308
+Disease	MESH:D006973	hypertension	2191
+Disease	MESH:D014376	tuberculosis	2183
+Disease	MESH:D015658	HIV infection	2127
+Disease	MESH:D015658	HIV-1 infection	2107
+Disease	MESH:C537014	KD	2056
+Disease	MESH:D007239	RSV infection	2048
+Disease	MESH:D015658	HIV	2040
+Disease	MESH:D005355	fibrosis	1963
+Disease	MESH:D014766	viremia	1952
+Disease	MESH:D012141	respiratory tract infection	1948
+
+```
+
+
 ## Top Gene Instances
 
 ```sparql
