@@ -202,7 +202,79 @@ Mutation	rs8099917	rs8099917	84
 
 ```
 
+## Top Chemical Instances
 
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type ?pmc_identifier ?text (count(?text) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .
+    FILTER (?pmc_type='Chemical').
+    
+    
+} group by ?pmc_type ?pmc_identifier ?text order by DESC(?count)
+
+
+```
+
+```tsv
+?pmc_type	?pmc_identifier	?text	?count
+Chemical	MESH:D009584	N	16732
+Chemical	MESH:C032259	SDS	6791
+Chemical	MESH:D010100	oxygen	5529
+Chemical	MESH:D002784	cholesterol	5022
+Chemical	MESH:D012965	NaCl	4497
+Chemical	MESH:D002245	CO2	4326
+Chemical	MESH:D004121	DMSO	4031
+Chemical	MESH:D000255	ATP	3818
+Chemical	MESH:D012254	ribavirin	3765
+Chemical	MESH:D005947	glucose	3624
+Chemical	MESH:D006859	"1H"	3578
+Chemical	MESH:D003545	cysteine	3564
+Chemical	MESH:C045260	PFU	3335
+Chemical	MESH:D010710	phosphate	3269
+Chemical	MESH:D002118	calcium	3193
+Chemical	MESH:D006859	hydrogen	2994
+Chemical	MESH:D006859	"2H"	2985
+Chemical	MESH:D004492	EDTA	2934
+Chemical	MESH:D016650	FITC	2914
+Chemical	MESH:C047902	serine	2894
+Chemical	MESH:D053139	oseltamivir	2875
+Chemical	MESH:D000431	ethanol	2824
+Chemical	MESH:D012794	sialic acid	2428
+Chemical	MESH:D010406	penicillin	2383
+Chemical	MESH:D004220	disulfide	2310
+Chemical	MESH:D008358	mannose	2085
+Chemical	MESH:D013395	sucrose	2045
+Chemical	MESH:C530429	Ser	1994
+Chemical	MESH:D013307	streptomycin	1984
+Chemical	MESH:D000431	alcohol	1981
+Chemical	MESH:D002118	Ca2+	1952
+Chemical	MESH:D002241	carbohydrate	1929
+Chemical	MESH:C103208	CH	1871
+Chemical	MESH:D009569	nitric oxide	1862
+Chemical	MESH:D009584	nitrogen	1816
+Chemical	MESH:D002244	C	1762
+Chemical	MESH:C114808	lysine	1680
+Chemical	MESH:D002738	*chloroquine*	1673
+Chemical	MESH:C003043	paraformaldehyde	1659
+Chemical	MESH:D002244	carbon	1649
+Chemical	MESH:D000432	methanol	1617
+Chemical	MESH:D005557	formalin	1568
+Chemical	MESH:D012834	silver	1568
+Chemical	MESH:D009705	nucleoside	1566
+Chemical	MESH:D015636	MgCl2	1539
+Chemical	MESH:C513342	"13C"	1522
+Chemical	MESH:D001127	arginine	1520
+Chemical	MESH:C014843	Tris-HCl	1508
+Chemical	MESH:D000409	alanine	1467
+Chemical	MESH:D013256	steroid	1466
+```
 
 
 ## Top Species Instances
