@@ -76,6 +76,52 @@ Gene	"8519"	IFITM1	1939
 
 ```
 
+## Top Mutation Instances
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type ?pmc_identifier ?text (count(?text) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .
+    FILTER (?pmc_type='Mutation').
+    
+    
+} group by ?pmc_type ?pmc_identifier ?text order by DESC(?count)
+
+```
+
+
+```tsv
+?pmc_type	?pmc_identifier	?text	?count
+Mutation	rs12252	rs12252	520
+Mutation	p.N214A	N214A	171
+Mutation	p.H275Y	H275Y	169
+Mutation	rs12979860	rs12979860	167
+Mutation	rs763926088	G1670A	158
+Mutation	rs4804803	rs4804803	154
+Mutation	p.H74L	H74L	132
+Mutation	rs1469321633	M90T	131
+Mutation	rs34481144	rs34481144	131
+Mutation	p.G64S	G64S	130
+Mutation	p.M250K	M250K	116
+Mutation	p.N63Y	N63Y	113
+Mutation	p.S31N	S31N	101
+Mutation	p.I529T	I529T	99
+Mutation	p.H274Y	H274Y	90
+Mutation	c.del32	Delta32	88
+Mutation	p.A372V	A372V	86
+Mutation	p.M1058L	M1058L	86
+Mutation	p.D222G	D222G	84
+Mutation	rs8099917	rs8099917	84
+
+
+
+```
 
 
 
