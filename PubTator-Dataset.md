@@ -261,7 +261,7 @@ Chemical	MESH:D009569	nitric oxide	1862
 Chemical	MESH:D009584	nitrogen	1816
 Chemical	MESH:D002244	C	1762
 Chemical	MESH:C114808	lysine	1680
-Chemical	MESH:D002738	*chloroquine*	1673
+Chemical	MESH:D002738	chloroquine	1673
 Chemical	MESH:C003043	paraformaldehyde	1659
 Chemical	MESH:D002244	carbon	1649
 Chemical	MESH:D000432	methanol	1617
