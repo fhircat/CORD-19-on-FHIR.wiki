@@ -1,3 +1,84 @@
+## Top Gene Instances
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type ?pmc_identifier ?text (count(?text) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .
+    FILTER (?pmc_type='Gene').
+    
+    
+} group by ?pmc_type ?pmc_identifier ?text order by DESC(?count)
+
+
+
+```
+
+```tsv
+
+?pmc_type	?pmc_identifier	?text	?count
+Gene	"3439"	IFN	21720
+Gene	"925"	CD8	18219
+Gene	"920"	CD4	13508
+Gene	"12504"	CD4	8876
+Gene	"56925"	muM	8236
+Gene	"23586"	RIG-I	8218
+Gene	"3458"	IFN-gamma	6603
+Gene	"4790"	NF-kappaB	6067
+Gene	"10410"	IFITM3	5890
+Gene	"15978"	IFN-gamma	5643
+Gene	"6301"	SARS	4982
+Gene	"59272"	ACE2	4738
+Gene	"3586"	IL-10	4329
+Gene	"3569"	IL-6	4321
+Gene	"9636"	ISG15	4238
+Gene	"7124"	TNF-alpha	4232
+Gene	"3439"	interferon	4104
+Gene	"260431"	COPD	3628
+Gene	"70008"	ACE2	3605
+Gene	"3456"	IFN-beta	3517
+Gene	"16153"	IL-10	3475
+Gene	"3439"	IFN-alpha	3447
+Gene	"57506"	MAVS	3444
+Gene	"21898"	LPS	3379
+Gene	"5610"	PKR	3326
+Gene	"3661"	IRF3	3213
+Gene	"6772"	STAT1	3211
+Gene	"30835"	DC-SIGN	2964
+Gene	"155030"	Gag	2747
+Gene	"1803"	DPP4	2700
+Gene	"64135"	MDA5	2692
+Gene	"220972"	miR	2645
+Gene	"7157"	p53	2467
+Gene	"3553"	IL-1beta	2398
+Gene	"3845"	NS3	2293
+Gene	"2597"	GAPDH	2286
+Gene	"16193"	IL-6	2261
+Gene	"3576"	IL-8	2236
+Gene	"21926"	TNF-alpha	2201
+Gene	"3700"	gp120	2190
+Gene	"83939"	eIF2alpha	2178
+Gene	"100616444"	Env	2140
+Gene	"1401"	CRP	2136
+Gene	"10045"	nsp1	2082
+Gene	"72935"	mAbs	2041
+Gene	"164045"	helicase	2030
+Gene	"16059"	IgG	1998
+Gene	"3630"	insulin	1984
+Gene	"3107"	MHC	1975
+Gene	"8519"	IFITM1	1939
+
+
+```
+
+
+
+
 
 ## Top Species Instances
 
