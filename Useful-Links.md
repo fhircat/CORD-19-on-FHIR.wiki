@@ -5,3 +5,6 @@
 * COVID-19 and Angiotensin-Converting Enzyme Inhibitors and Angiotensin Receptor Blockers - What Is the Evidence? https://jamanetwork.com/journals/jama/fullarticle/2763803
 * Oxford COVID-19 Evidence Service https://www.cebm.net/oxford-covid-19
 * LitCovid: https://www.ncbi.nlm.nih.gov/research/coronavirus/ 
+* PICO Ontology: https://linkeddata.cochrane.org/pico-ontology
+* PICO Finder: https://linkeddata.cochrane.org/picofinder
+* PICO+: https://colloquium2019.cochrane.org/abstracts/pico-extending-cochrane-pico-patient-intervention-comparison-outcome-ontology-encompass
