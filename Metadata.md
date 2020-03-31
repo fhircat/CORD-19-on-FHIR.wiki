@@ -29,6 +29,7 @@ SELECT distinct (count(?pmc) as ?count) WHERE {
 ```
 
 '''tsv
-"1756"^^xsd:integer
+
+1756
 
 ```
