@@ -1,3 +1,24 @@
+## Co-occurrence Query
+
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+SELECT distinct ?type0 ?pmc_id0 ?text0 ?type1 ?pmc_id1 ?text1 WHERE {
+?pmc pmc:annotations
+[ pmc:id ?id0 ; pmc:text ?text0 ; pmc:infons
+[ pmc:type ?type0 ; pmc:identifier ?pmc_id0 ] ] .
+[ pmc:id ?id1 ; pmc:text ?text1 ; pmc:infons
+[ pmc:type ?type1 ; pmc:identifier ?pmc_id1 ] ] .
+FILTER (?pmc_id0 = '9606') .
+    
+}
+
+
+```
+
+
 ## Top Disease Instance
 
 ```sparql
