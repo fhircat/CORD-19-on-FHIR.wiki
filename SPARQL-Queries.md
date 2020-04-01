@@ -1,3 +1,42 @@
+## Comorbidities of infection and cancer
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+select distinct ?codingsystemvalue ?codingcodevalue ?textvalue ?mcodingsystemvalue ?mcodingcodevalue ?mtextvalue where { 
+    ?composition fhir:Composition.section ?section .
+    ?section fhir:Composition.section.entry ?sectionentry .
+    ?sectionentry fhir:link ?link .
+    ?link rdf:type fhir:Condition .
+    ?link fhir:Condition.code ?code .
+    ?code fhir:CodeableConcept.coding ?coding .
+    ?coding fhir:Coding.code ?codingcode .
+    ?codingcode fhir:value ?codingcodevalue  .
+    ?coding fhir:Coding.system ?codingsystem .
+    ?codingsystem fhir:value ?codingsystemvalue .
+    ?code fhir:CodeableConcept.text ?text .
+    ?text fhir:value ?textvalue .
+    ?section fhir:Composition.section.entry ?msectionentry .
+    ?msectionentry fhir:link ?mlink .
+    ?mlink rdf:type fhir:Condition .
+    ?mlink fhir:Condition.code ?mcode .
+    ?mcode fhir:CodeableConcept.coding ?mcoding .
+    ?mcoding fhir:Coding.code ?mcodingcode .
+    ?mcodingcode fhir:value ?mcodingcodevalue  .
+    ?mcoding fhir:Coding.system ?mcodingsystem .
+    ?mcodingsystem fhir:value ?mcodingsystemvalue .
+    ?mcode fhir:CodeableConcept.text ?mtext .
+    ?mtext fhir:value ?mtextvalue .   
+    FILTER (?link != ?mlink && (contains(?textvalue, "infection") || contains(?textvalue, "infectious")) && contains(?mtextvalue, "cancer")) .
+    
+    
+} 
+
+
+
+
+```
+
 
 ## Comorbidities of infection and diabetes
 
