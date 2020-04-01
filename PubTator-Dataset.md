@@ -1,3 +1,93 @@
+## Co-morbidities of infection and cancer
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+SELECT distinct ?pmc_id0 ?text0 ?pmc_id1 ?text1 (count(?text1) as ?count) WHERE {
+?pmc pmc:annotations
+[ pmc:id ?id0 ; pmc:text ?text0 ; pmc:infons
+[ pmc:type ?type0 ; pmc:identifier ?pmc_id0 ] ] .
+    FILTER ((?type0 = 'Disease') && contains (lcase(str(?text0)), "infection")) .
+    {select * where{
+ 		?pmc pmc:annotations           
+		[ pmc:id ?id1 ; pmc:text ?text1 ; pmc:infons
+		[ pmc:type ?type1 ; pmc:identifier ?pmc_id1 ] ] . 
+            FILTER ((?type1="Disease") && (contains (lcase(str(?text1)), "cancer") || contains (lcase(str(?text1)), "tumor"))).
+            
+        }
+        
+    } 
+    
+}Group by ?pmc_id0 ?text0 ?pmc_id1 ?text1 Order by DESC(?count)
+
+
+```
+```tsv
+?pmc_id0	?text0	?pmc_id1	?text1	?count
+MESH:D007239	infection	MESH:D009369	cancer	1010
+MESH:D007239	infection	MESH:D009369	tumor	889
+MESH:D007239	infection	MESH:D009369	tumors	252
+MESH:D014777	viral infection	MESH:D009369	tumor	234
+MESH:D007239	infection	MESH:D009369	cancers	213
+MESH:D014777	viral infection	MESH:D009369	cancer	212
+MESH:D014777	viral infections	MESH:D009369	cancer	202
+MESH:D014412	virus infection	MESH:D009369	tumor	191
+MESH:D014777	viral infections	MESH:D009369	tumor	97
+MESH:D014412	virus infection	MESH:D009369	tumors	81
+MESH:D007239	infection	MESH:D009336	tumor necrosis	76
+MESH:D014412	virus infection	MESH:D009369	cancer	74
+MESH:D015658	HIV infection	MESH:D009369	cancer	74
+MESH:D007239	HPV infection	MESH:D009369	cancer	73
+MESH:D007239	infections	MESH:D009369	cancer	71
+MESH:D014777	viral infection	MESH:D009369	tumors	63
+MESH:D007239	infection	MESH:D011471	prostate cancer	62
+MESH:D006526	HCV infection	MESH:D009369	tumor	59
+MESH:D007239	infection	MESH:D001943	breast cancer	59
+MESH:D007239	infection	MESH:D052556	NPC tumors	59
+MESH:D001424	bacterial infections	MESH:D009369	cancer	52
+MESH:D007239	infection	MESH:D052556	NPC tumor	48
+MESH:D014777	viral infections	MESH:D009369	cancers	45
+MESH:D007239	infection	MESH:D008175	lung cancer	38
+MESH:D006526	HCV infection	MESH:D009369	cancer	37
+MESH:D007251	influenza infection	MESH:D009369	cancer	37
+MESH:D006526	HCV infection	MESH:D006528	liver cancer	34
+MESH:D007239	HPV infections	MESH:D009369	cancer	32
+MESH:D014777	viral infection	MESH:D009369	cancers	30
+MESH:D012141	respiratory infections	MESH:D009369	cancer	29
+MESH:D015658	HIV-1 infection	MESH:D009369	cancer	29
+MESH:D001424	Bacterial infection	MESH:D009369	metabolism Cancer	28
+MESH:D001424	bacterial infection	MESH:D009369	cancer	28
+MESH:D045169	SARS infection	MESH:D009369	cancer	28
+MESH:D014777	viral infections	MESH:D009369	tumors	27
+MESH:D007239	infections	MESH:D009369	tumor	26
+MESH:D014412	virus infections	MESH:D009369	cancer	26
+MESH:D015658	HIV infection	MESH:D009369	tumor	26
+MESH:D009369	tumor infection	MESH:D009369	tumor	25
+MESH:D009521	NDV infection	MESH:D009369	cancer	25
+MESH:D001424	Bacterial infection	MESH:D001943	Breast cancer	24
+MESH:D007239	RSV infection	MESH:D009369	cancer	24
+MESH:D007239	infection	MESH:D006528	liver cancer	23
+MESH:D007239	infections	MESH:D009369	cancers	22
+MESH:D009369	infection and cancer	MESH:D009369	infection and cancer	22
+MESH:D007239	HCMV infection	MESH:D009369	cancer	21
+MESH:D012141	Respiratory viral infections	MESH:D009369	cancer	21
+MESH:D015658	HIV infection	MESH:D009369	cancers	21
+MESH:D006509	HBV infection	MESH:D009369	tumor	20
+MESH:C537372	KSHV infection	MESH:D009369	cancer	19
+MESH:D007239	FeLV infection	MESH:D009369	tumors	19
+MESH:D007239	HPV infection	MESH:D009369	cancers	19
+MESH:D007239	Malassezia infection	MESH:D009369	tumor	19
+MESH:D007239	infection	MESH:D015179	colon cancer	19
+MESH:D007251	influenza virus infection	MESH:D009369	cancer	19
+
+
+
+```
+
+
+
+
 ## Co-morbidities of diabetes
 
 ```sparql
