@@ -1,22 +1,88 @@
-## Co-occurrence Query
+## Co-morbidities of diabetes
 
 ```sparql
 
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX fhir: <http://hl7.org/fhir/>
 PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
-SELECT distinct ?type0 ?pmc_id0 ?text0 ?type1 ?pmc_id1 ?text1 WHERE {
+SELECT distinct ?text0 ?text1 (count(?text1) as ?count) WHERE {
 ?pmc pmc:annotations
 [ pmc:id ?id0 ; pmc:text ?text0 ; pmc:infons
 [ pmc:type ?type0 ; pmc:identifier ?pmc_id0 ] ] .
-[ pmc:id ?id1 ; pmc:text ?text1 ; pmc:infons
-[ pmc:type ?type1 ; pmc:identifier ?pmc_id1 ] ] .
-FILTER (?pmc_id0 = '9606') .
+    FILTER ((?type0 = 'Disease') && !contains (lcase(str(?text0)), "diabetes")) .
+    {select * where{
+ 		?pmc pmc:annotations           
+		[ pmc:id ?id1 ; pmc:text ?text1 ; pmc:infons
+		[ pmc:type ?type1 ; pmc:identifier ?pmc_id1 ] ] . 
+            FILTER ((?type1="Disease") && contains (lcase(str(?text1)), "diabetes")).
+            
+        }
+        
+    } 
     
-}
+}Group by ?text0 ?text1 Order by DESC(?count)
 
 
 ```
+
+```tsv
+
+?text0	?text1	?count
+hypertension	diabetes	701
+diabetic	diabetes	554
+infection	diabetes	511
+obesity	diabetes	477
+dementia	diabetes	397
+cancer	diabetes	296
+inflammation	diabetes	286
+cardiovascular disease	diabetes	216
+stroke	diabetes	196
+death	diabetes	183
+asthma	diabetes	163
+hypertension	diabetes mellitus	163
+diabetic nephropathy	diabetes	157
+Ischemic heart disease	Diabetes mellitus	154
+heart disease	diabetes	131
+cardiovascular diseases	diabetes	130
+Cerebrovascular disease	Diabetes mellitus	117
+Congenital anomalies	Diabetes mellitus	117
+Preterm birth complications	Diabetes mellitus	117
+pneumonia	diabetes	117
+hyperglycemia	diabetes	108
+albuminuria	diabetes	104
+autoimmunity	diabetes	104
+Low back pain	Diabetes mellitus	103
+cerebrovascular disease	diabetes	103
+malaria	diabetes	98
+fever	diabetes	96
+dementia	type 2 diabetes	95
+obese	diabetes	89
+infection	diabetes mellitus	84
+chronic diseases	diabetes	83
+chronic kidney disease	diabetes	77
+AIDS	diabetes	76
+respiratory infections	Diabetes mellitus	75
+atherosclerosis	diabetes	74
+chronic disease	diabetes	74
+MERS-CoV infection	diabetes	72
+kidney disease	diabetes	71
+multiple sclerosis	diabetes	69
+fever	diabetes mellitus	67
+tumor	diabetes	65
+Hypertension	Diabetes	63
+depressive disorder	Diabetes mellitus	63
+rheumatoid arthritis	diabetes	62
+viral infection	diabetes	61
+heart diseases	diabetes	60
+myocardial infarction	diabetes	60
+sepsis	diabetes	60
+HIV	diabetes	59
+autoimmune diseases	diabetes	59
+
+
+
+```
+
 
 
 ## Top Disease Instance
