@@ -95,7 +95,7 @@ MESH:D007251	influenza virus infection	MESH:D009369	cancer	19
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX fhir: <http://hl7.org/fhir/>
 PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
-SELECT distinct ?text0 ?text1 (count(?text1) as ?count) WHERE {
+SELECT distinct ?pmc_id0 ?text0 ?pmc_id1 ?text1 (count(?text1) as ?count) WHERE {
 ?pmc pmc:annotations
 [ pmc:id ?id0 ; pmc:text ?text0 ; pmc:infons
 [ pmc:type ?type0 ; pmc:identifier ?pmc_id0 ] ] .
@@ -110,66 +110,65 @@ SELECT distinct ?text0 ?text1 (count(?text1) as ?count) WHERE {
         
     } 
     
-}Group by ?text0 ?text1 Order by DESC(?count)
+}Group by ?pmc_id0 ?text0 ?pmc_id1 ?text1 Order by DESC(?count)
+
 
 
 ```
 
 ```tsv
 
-?text0	?text1	?count
-hypertension	diabetes	701
-diabetic	diabetes	554
-infection	diabetes	511
-obesity	diabetes	477
-dementia	diabetes	397
-cancer	diabetes	296
-inflammation	diabetes	286
-cardiovascular disease	diabetes	216
-stroke	diabetes	196
-death	diabetes	183
-asthma	diabetes	163
-hypertension	diabetes mellitus	163
-diabetic nephropathy	diabetes	157
-Ischemic heart disease	Diabetes mellitus	154
-heart disease	diabetes	131
-cardiovascular diseases	diabetes	130
-Cerebrovascular disease	Diabetes mellitus	117
-Congenital anomalies	Diabetes mellitus	117
-Preterm birth complications	Diabetes mellitus	117
-pneumonia	diabetes	117
-hyperglycemia	diabetes	108
-albuminuria	diabetes	104
-autoimmunity	diabetes	104
-Low back pain	Diabetes mellitus	103
-cerebrovascular disease	diabetes	103
-malaria	diabetes	98
-fever	diabetes	96
-dementia	type 2 diabetes	95
-obese	diabetes	89
-infection	diabetes mellitus	84
-chronic diseases	diabetes	83
-chronic kidney disease	diabetes	77
-AIDS	diabetes	76
-respiratory infections	Diabetes mellitus	75
-atherosclerosis	diabetes	74
-chronic disease	diabetes	74
-MERS-CoV infection	diabetes	72
-kidney disease	diabetes	71
-multiple sclerosis	diabetes	69
-fever	diabetes mellitus	67
-tumor	diabetes	65
-Hypertension	Diabetes	63
-depressive disorder	Diabetes mellitus	63
-rheumatoid arthritis	diabetes	62
-viral infection	diabetes	61
-heart diseases	diabetes	60
-myocardial infarction	diabetes	60
-sepsis	diabetes	60
-HIV	diabetes	59
-autoimmune diseases	diabetes	59
-
-
+?pmc_id0	?text0	?pmc_id1	?text1	?count
+MESH:D006973	hypertension	MESH:D003920	diabetes	701
+MESH:D003920	diabetic	MESH:D003920	diabetes	554
+MESH:D007239	infection	MESH:D003920	diabetes	511
+MESH:D009765	obesity	MESH:D003920	diabetes	477
+MESH:D003704	dementia	MESH:D003920	diabetes	397
+MESH:D009369	cancer	MESH:D003920	diabetes	296
+MESH:D007249	inflammation	MESH:D003920	diabetes	286
+MESH:D002318	cardiovascular disease	MESH:D003920	diabetes	216
+MESH:D020521	stroke	MESH:D003920	diabetes	196
+MESH:D003643	death	MESH:D003920	diabetes	183
+MESH:D001249	asthma	MESH:D003920	diabetes	163
+MESH:D006973	hypertension	MESH:D003920	diabetes mellitus	163
+MESH:D003928	diabetic nephropathy	MESH:D003920	diabetes	157
+MESH:D017202	Ischemic heart disease	MESH:D003920	Diabetes mellitus	154
+MESH:D006331	heart disease	MESH:D003920	diabetes	131
+MESH:D002318	cardiovascular diseases	MESH:D003920	diabetes	130
+MESH:D000013	Congenital anomalies	MESH:D003920	Diabetes mellitus	117
+MESH:D002561	Cerebrovascular disease	MESH:D003920	Diabetes mellitus	117
+MESH:D011014	pneumonia	MESH:D003920	diabetes	117
+MESH:D047928	Preterm birth complications	MESH:D003920	Diabetes mellitus	117
+MESH:D006943	hyperglycemia	MESH:D003920	diabetes	108
+MESH:D000419	albuminuria	MESH:D003920	diabetes	104
+MESH:D001327	autoimmunity	MESH:D003920	diabetes	104
+MESH:D002561	cerebrovascular disease	MESH:D003920	diabetes	103
+MESH:D017116	Low back pain	MESH:D003920	Diabetes mellitus	103
+MESH:D008288	malaria	MESH:D003920	diabetes	98
+MESH:D005334	fever	MESH:D003920	diabetes	96
+MESH:D003704	dementia	MESH:D003924	type 2 diabetes	95
+MESH:D009765	obese	MESH:D003920	diabetes	89
+MESH:D007239	infection	MESH:D003920	diabetes mellitus	84
+MESH:D002908	chronic diseases	MESH:D003920	diabetes	83
+MESH:D051436	chronic kidney disease	MESH:D003920	diabetes	77
+MESH:D000163	AIDS	MESH:D003920	diabetes	76
+MESH:D012141	respiratory infections	MESH:D003920	Diabetes mellitus	75
+MESH:D002908	chronic disease	MESH:D003920	diabetes	74
+MESH:D050197	atherosclerosis	MESH:D003920	diabetes	74
+MESH:D018352	MERS-CoV infection	MESH:D003920	diabetes	72
+MESH:D007674	kidney disease	MESH:D003920	diabetes	71
+MESH:D009103	multiple sclerosis	MESH:D003920	diabetes	69
+MESH:D005334	fever	MESH:D003920	diabetes mellitus	67
+MESH:D009369	tumor	MESH:D003920	diabetes	65
+MESH:D003866	depressive disorder	MESH:D003920	Diabetes mellitus	63
+MESH:D006973	Hypertension	MESH:D003920	Diabetes	63
+MESH:D001172	rheumatoid arthritis	MESH:D003920	diabetes	62
+MESH:D014777	viral infection	MESH:D003920	diabetes	61
+MESH:D006331	heart diseases	MESH:D003920	diabetes	60
+MESH:D009203	myocardial infarction	MESH:D003920	diabetes	60
+MESH:D018805	sepsis	MESH:D003920	diabetes	60
+MESH:D001327	autoimmune diseases	MESH:D003920	diabetes	59
+MESH:D015658	HIV	MESH:D003920	diabetes	59
 
 ```
 
