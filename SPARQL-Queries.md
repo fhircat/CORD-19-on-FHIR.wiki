@@ -1,5 +1,5 @@
 
-## comorbidities of infection and diabetes
+## Comorbidities of infection and diabetes
 
 ```sparql
 
