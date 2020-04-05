@@ -19,13 +19,15 @@ Mortality AND
 
 cpico:number_of_participants_with_treatment-related_adverse_events
 
+
+```txt
 Incidence https://www.nlm.nih.gov/research/umls/C0021149
 Treatment-related adverse events CCTO:000098
 
 Incidence AND
    condition some Treatment-related adverse events
 
-
+```
 
 ## critical illness rate 14 days after randomization 
 
@@ -33,6 +35,7 @@ Incidence AND
 
 cpico:critical_illness_rate_14_days_after_randomization
 
+```txt
 
 Critical Illness https://www.nlm.nih.gov/research/umls/C0010340
 Incidence https://www.nlm.nih.gov/research/umls/C0021149
@@ -45,11 +48,11 @@ Incidence AND
     duration some 14 Days AND
     after some Randomization
 
-
+```
 ## Temperature recovery time (time to resolution of fever, defined as return of body temperature for > 72 hours)
 cpico:temperature_recovery_time
 
-
+```txt
 Body Temperature  https://www.nlm.nih.gov/research/umls/C0039476
 Recovery https://www.nlm.nih.gov/research/umls/C1555688
 Time https://www.nlm.nih.gov/research/umls/C0040223
@@ -57,11 +60,13 @@ Time https://www.nlm.nih.gov/research/umls/C0040223
 Time AND
    vital_sign some Body Temperature AND
    outcome some Recovery
-
+```
 
 ## Cough remission time (defined as cough relief maintained for > 72 hours)
 
 cpico:cough_remission_time
+
+```txt
 
 Cough https://www.nlm.nih.gov/research/umls/C0010200
 Remission https://www.nlm.nih.gov/research/umls/C0544452
@@ -70,12 +75,14 @@ Time https://www.nlm.nih.gov/research/umls/C0040223
 Time AND
    condition some Cough AND
    outcome some Remission
-
+```
 
 
 ## Progression to severe illness
 
 cpico:progression_to_severe_illness
+
+```txt
 
 Disease progression https://www.nlm.nih.gov/research/umls/C0242656
 Critical Illness https://www.nlm.nih.gov/research/umls/C0010340
@@ -83,14 +90,16 @@ Progressing to https://www.nlm.nih.gov/research/umls/C0205329
 
 Disease progress AND
     progressing_to some Critical Illness
-
+```
 
 ## Adverse reactions
 cpico:adverse_reactions
 
+```txt
 
 Adverse Reactions  https://www.nlm.nih.gov/research/umls/C0559546
 
+```
 
 
 
