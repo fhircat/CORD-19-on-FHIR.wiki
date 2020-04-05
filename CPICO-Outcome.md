@@ -5,12 +5,15 @@
 ## Mortality at 14 days
 cpico:mortality_at_14_days
 
+```txt
+
 Mortality http://id.nlm.nih.gov/mesh/Q000401
 Days https://www.nlm.nih.gov/research/umls/C0439228
 
 Mortality AND
    duration some 14 Days
 
+```
 
 ## number of participants with treatment-related adverse events as assessed by CTCAE v5.0
 
