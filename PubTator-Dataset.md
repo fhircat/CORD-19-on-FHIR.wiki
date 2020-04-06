@@ -23,7 +23,7 @@ SELECT distinct ?pmc_id0 ?text0 ?pmc_id1 ?text1 (count(?text1) as ?count) WHERE 
 }Group by ?pmc_id0 ?text0 ?pmc_id1 ?text1 Order by DESC(?count)
 
 
-
+Query took 3m 26s
 
 ```
 
