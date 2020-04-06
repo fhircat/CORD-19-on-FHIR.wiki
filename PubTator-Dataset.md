@@ -1,3 +1,90 @@
+## Co-occurrence of diabetes and gene
+
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+SELECT distinct ?pmc_id0 ?text0 ?pmc_id1 ?text1 (count(?text1) as ?count) WHERE {
+?pmc pmc:annotations
+[ pmc:id ?id0 ; pmc:text ?text0 ; pmc:infons
+[ pmc:type ?type0 ; pmc:identifier ?pmc_id0 ] ] .
+    FILTER ((?type0 = 'Disease') && contains (lcase(str(?text0)), "diabetes")) .
+    {select * where{
+ 		?pmc pmc:annotations           
+		[ pmc:id ?id1 ; pmc:text ?text1 ; pmc:infons
+		[ pmc:type ?type1 ; pmc:identifier ?pmc_id1 ] ] . 
+            FILTER ((?type1="Gene")).
+            
+        }
+        
+    } 
+    
+}Group by ?pmc_id0 ?text0 ?pmc_id1 ?text1 Order by DESC(?count)
+
+
+
+
+```
+
+```tsv
+
+	pmc_id0	text0	pmc_id1	text1	count
+1	MESH:D003920	diabetes	70008	ACE2	"729"^^xsd:integer
+2	MESH:D003920	diabetes	3630	insulin	"621"^^xsd:integer
+3	MESH:D003920	diabetes	59272	ACE2	"611"^^xsd:integer
+4	MESH:D003920	Diabetes	59272	ACE2	"186"^^xsd:integer
+5	MESH:D003920	diabetes	3605	IL-17A	"168"^^xsd:integer
+6	MESH:D003920	diabetes	1803	DPP4	"151"^^xsd:integer
+7	MESH:D003920	diabetes	1636	ACE	"144"^^xsd:integer
+8	MESH:D003920	diabetes	11491	ADAM17	"134"^^xsd:integer
+9	MESH:D003920	diabetes	1803	DPP-4	"133"^^xsd:integer
+10	MESH:D003920	diabetes	11421	ACE	"124"^^xsd:integer
+11	MESH:D003920	diabetes	1822	NOD	"115"^^xsd:integer
+12	MESH:D003920	diabetes	925	CD8	"104"^^xsd:integer
+13	MESH:D003920	diabetes	11606	Ang II	"91"^^xsd:integer
+14	MESH:D003920	diabetes	3605	IL-17	"83"^^xsd:integer
+15	MESH:D003920	diabetes	920	CD4	"79"^^xsd:integer
+16	MESH:D003920	diabetes	302668	ACE2	"71"^^xsd:integer
+17	MESH:D003920	diabetes mellitus	3630	insulin	"69"^^xsd:integer
+18	MESH:D003920	Diabetes	1636	ACE	"65"^^xsd:integer
+19	MESH:D003920	diabetes	1605	DAG	"64"^^xsd:integer
+20	MESH:D003924	type 2 diabetes	3630	insulin	"59"^^xsd:integer
+21	MESH:D003920	diabetes	2539	G6PD	"56"^^xsd:integer
+22	MESH:D003920	diabetes	64135	MDA5	"56"^^xsd:integer
+23	MESH:D003920	diabetes	16171	IL-17A	"51"^^xsd:integer
+24	MESH:D003920	diabetes	15945	CXCL10	"50"^^xsd:integer
+25	MESH:D003920	Diabetes	7057	TSP	"50"^^xsd:integer
+26	MESH:D003920	diabetes	183	Ang-II	"49"^^xsd:integer
+27	MESH:D003920	diabetes	12504	CD4	"45"^^xsd:integer
+28	MESH:D003920	diabetes	5972	renin	"44"^^xsd:integer
+29	MESH:D003920	diabetes	305843	Ang	"42"^^xsd:integer
+30	MESH:D003920	Diabetes	3630	insulin	"42"^^xsd:integer
+31	MESH:D003920	diabetes	57314	Th1	"42"^^xsd:integer
+32	MESH:D003920	diabetes	24310	ACE	"41"^^xsd:integer
+33	MESH:D003920	diabetes	284;285;51378;27329	Ang-(1-7	"41"^^xsd:integer
+34	MESH:D003920	diabetes	3439	IFN	"38"^^xsd:integer
+35	MESH:D003920	Diabetes	59272	hACE2	"36"^^xsd:integer
+36	MESH:D003924	type 2 diabetes	19016	PPARgamma	"35"^^xsd:integer
+37	MESH:D003920	diabetes	2740	GLP-1	"34"^^xsd:integer
+38	MESH:D003920	diabetes	3458	IFNgamma	"34"^^xsd:integer
+39	MESH:D003920	diabetes	3569	IL-6	"34"^^xsd:integer
+40	MESH:D003920	diabetes	64135	MDA-5	"34"^^xsd:integer
+41	MESH:D003920	diabetes	64135	IFIH1	"33"^^xsd:integer
+42	MESH:D003920	diabetes	24179	Ang II	"32"^^xsd:integer
+43	MESH:D003920	diabetes	3119	HLA	"31"^^xsd:integer
+44	MESH:D003920	diabetes	7124	TNFalpha	"31"^^xsd:integer
+45	MESH:D003920	diabetes	177	RAGE	"30"^^xsd:integer
+46	MESH:D003920	diabetes mellitus	3952	leptin	"30"^^xsd:integer
+47	MESH:D003922	autoimmune diabetes	3605	IL-17A	"30"^^xsd:integer
+48	MESH:D003920	diabetes	16153	IL-10	"29"^^xsd:integer
+49	MESH:D003920	diabetes	15978	IFNgamma	"28"^^xsd:integer
+50	MESH:D003924	type 2 diabetes	1803	DPP-4	"28"^^xsd:integer
+
+
+```
+
+
 ## Co-morbidities of infection and cancer
 
 ```sparql
