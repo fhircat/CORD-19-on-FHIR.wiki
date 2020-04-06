@@ -1,5 +1,3 @@
-# Analysis of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research)
-
 ## SPARQL Query Examples
 * [SPARQL Queries for CORD-19-on-FHIR dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/SPARQL-Queries)
 * [SPARQL Queries for Pubtator dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/PubTator-Dataset)
@@ -8,7 +6,8 @@
 ## COVID-19 PICO Ontology
 * [CPICO Documentation](https://github.com/fhircat/CORD-19-on-FHIR/tree/master/ontologies)
 
-## CORD-19 dataset content
+## Analysis of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research)
+CORD-19 dataset content
 * Commercial use subset (includes PMC content) -- 9000 papers, 186Mb
     * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/examples/sample_comm_use.json)
 * Non-commercial use subset (includes PMC content) -- 1973 papers, 36Mb
