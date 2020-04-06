@@ -1,10 +1,5 @@
 # Analysis of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research)
 
-Proposed approach:
-1) Run documents through the [NLP2FHIR](https://github.com/BD2KOnFHIR/NLP2FHIR) pipeline, producing FHIR R4 resources descriptions.
-2) Convert FHIR R4 resources to RDF using the [FHIR to RDF converter](https://github.com/BD2KOnFHIR/fhirtordf)
-3) Load resulting RDF into into a SPARQL Endpoint (target host at the moment: https://graph.fhircat.org/graphdb)
-
 ## SPARQL Query Examples
 * [SPARQL Queries for CORD-19-on-FHIR dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/SPARQL-Queries)
 * [SPARQL Queries for Pubtator dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/PubTator-Dataset)
@@ -22,5 +17,10 @@ Proposed approach:
     * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/examples/sample_pmc_custom_license.json)
 * bioRxiv/medRxiv subset (pre-prints that are not peer reviewed) -- 803 papers, 13Mb
     * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/examples/sample_biorxiv_medrxiv.json)
+
+## Proposed approach:
+1) Run documents through the [NLP2FHIR](https://github.com/BD2KOnFHIR/NLP2FHIR) pipeline, producing FHIR R4 resources descriptions.
+2) Convert FHIR R4 resources to RDF using the [FHIR to RDF converter](https://github.com/BD2KOnFHIR/fhirtordf)
+3) Load resulting RDF into into a SPARQL Endpoint (target host at the moment: https://graph.fhircat.org/graphdb)
 
 
