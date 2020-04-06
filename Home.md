@@ -5,6 +5,14 @@ Proposed approach:
 2) Convert FHIR R4 resources to RDF using the [FHIR to RDF converter](https://github.com/BD2KOnFHIR/fhirtordf)
 3) Load resulting RDF into into a SPARQL Endpoint (target host at the moment: https://graph.fhircat.org/graphdb)
 
+## SPARQL Query Examples
+* [SPARQL Queries for CORD-19-on-FHIR dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/SPARQL-Queries)
+* [SPARQL Queries for Pubtator dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/PubTator-Dataset)
+* [SPARQL Queries for Metadata dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/Metadata)
+
+## COVID-19 PICO Ontology
+* [CPICO Documentation](https://github.com/fhircat/CORD-19-on-FHIR/tree/master/ontologies)
+
 ## CORD-19 dataset content
 * Commercial use subset (includes PMC content) -- 9000 papers, 186Mb
     * [sample](https://github.com/fhircat/CORD-19-on-FHIR/blob/master/examples/sample_comm_use.json)
