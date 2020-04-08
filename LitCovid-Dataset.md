@@ -223,3 +223,80 @@ Gene	"22848"	AAK1	13
 
 
 ```
+
+## Top Chemical Instances
+
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type ?pmc_identifier ?text (count(?text) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .
+    FILTER (?pmc_type='Chemical').
+    
+    
+} group by ?pmc_type ?pmc_identifier ?text order by DESC(?count)
+
+```
+
+```tsv
+?pmc_type	?pmc_identifier	?text	?count
+Chemical	MESH:D010100	oxygen	210
+Chemical	MESH:D019438	ritonavir	193
+Chemical	MESH:D061466	lopinavir	175
+Chemical	MESH:D002738	chloroquine	163
+Chemical	MESH:D008550	melatonin	113
+Chemical	MESH:C112485	GA	101
+Chemical	MESH:D006886	hydroxychloroquine	91
+Chemical	MESH:D002738	Chloroquine	57
+Chemical	MESH:D012254	ribavirin	57
+Chemical	MESH:D053139	oseltamivir	53
+Chemical	MESH:D061466	Lopinavir	52
+Chemical	MESH:D002738	CQ	51
+Chemical	MESH:D006886	HCQ	50
+Chemical	MESH:D014867	water	48
+Chemical	MESH:D009534	niclosamide	46
+Chemical	MESH:D008550	Melatonin	45
+Chemical	C000606551	remdesivir	38
+Chemical	MESH:D012254	Ribavirin	38
+Chemical	MESH:D000069474	Sofosbuvir	34
+Chemical	MESH:D013994	tilorone	33
+Chemical	C000606551	Remdesivir	32
+Chemical	-	DMEM	30
+Chemical	MESH:D013994	Tilorone	29
+Chemical	-	FiO2	28
+Chemical	MESH:D009534	Niclosamide	28
+Chemical	-	PaO2	25
+Chemical	-	NIPPV	24
+Chemical	MESH:C502936	tocilizumab	23
+Chemical	MESH:D005947	glucose	23
+Chemical	MESH:D006160	GTP	22
+Chemical	MESH:D019438	Ritonavir	22
+Chemical	-	Wuhan	20
+Chemical	MESH:C023676	chloroquine phosphate	20
+Chemical	MESH:D006886	Hydroxychloroquine	20
+Chemical	-	SARS-S	19
+Chemical	MESH:D000438	alcohol	19
+Chemical	MESH:C502936	TCZ	18
+Chemical	MESH:D004121	DMSO	18
+Chemical	MESH:D006859	hydrogen	18
+Chemical	MESH:D013256	steroid	18
+Chemical	MESH:D002104	Cd	17
+Chemical	MESH:D009638	norepinephrine	17
+Chemical	MESH:D013256	steroids	17
+Chemical	-	CO2	16
+Chemical	MESH:C041747	nitazoxanide	16
+Chemical	MESH:C086979	arbidol	16
+Chemical	MESH:C502936	Tocilizumab	15
+Chemical	MESH:D003404	creatinine	15
+Chemical	MESH:D013307	streptomycin	15
+Chemical	-	CS	14
+Chemical	-	remdesivir	14
+
+
+```
