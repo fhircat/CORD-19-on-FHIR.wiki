@@ -2,6 +2,7 @@
 * [SPARQL Queries for CORD-19-on-FHIR dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/SPARQL-Queries)
 * [SPARQL Queries for Pubtator dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/PubTator-Dataset)
 * [SPARQL Queries for Metadata dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/Metadata)
+* []SPARQL Queries for LitCovid dataset](https://github.com/fhircat/CORD-19-on-FHIR/wiki/LitCovid-Dataset)
 
 ## COVID-19 PICO Ontology
 * [CPICO Documentation](https://github.com/fhircat/CORD-19-on-FHIR/tree/master/ontologies)
