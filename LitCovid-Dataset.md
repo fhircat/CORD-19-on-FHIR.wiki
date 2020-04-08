@@ -1,4 +1,16 @@
+## Total Counts
 
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+select distinct (count(?pmc) as ?count) where { 
+    ?pmc dc:source ?source   
+} 
+
+"3062"^^xsd:integer
+```
 
 ## Top Disease Instances
 
