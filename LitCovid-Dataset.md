@@ -1,4 +1,34 @@
-## Total Counts
+## Total Instance Counts by Data Types
+```sparql
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fhir: <http://hl7.org/fhir/>
+PREFIX pmc: <https://www.ncbi.nlm.nih.gov/pmc/articles#>
+select distinct ?pmc_type  (count(?pmc_type) as ?count) where { 
+    ?pmc pmc:annotations ?annotations .
+    ?annotations pmc:infons ?pmc_infons .
+    ?pmc_infons pmc:identifier ?pmc_identifier .
+    ?pmc_infons pmc:type ?pmc_type .
+    ?annotations pmc:text ?text .    
+    
+} group by ?pmc_type  order by DESC(?count)
+
+
+```
+
+```tsv
+?pmc_type	?count
+Species	34945
+Disease	29106
+Chemical	4718
+Gene	4382
+CellLine	460
+Mutation	117
+
+```
+
+
+## Total Document Counts
 
 ```sparql
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
