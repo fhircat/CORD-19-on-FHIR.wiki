@@ -2,6 +2,8 @@ If you know of a project that is doing semantic annotation of the [CORD-19 datas
 
 # Project name: CORD-19-on-FHIR
 
+Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
+
 Description: We are currently doing NLP to extract Conditions, Medications and Procedures from title and abstract.  We plan to expand this to also look at the article full text where available.  We are also using Pubtator to extract Species, Gene, Disease, Chemical, CellLine, 
 Mutation and Strain.  The result is represented in FHIR RDF.
 
@@ -11,11 +13,10 @@ Data license: Our annotations are CC0 licensed.
 
 Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
 
-Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
-
-
 
 # Project name: CORD-ReDrugS (Jim McCusker)
+
+Contact name and email: Jim McCusker (mccusj2@rpi.edu
 
 Description: Enhance ReDrugS [1] to use extracted entities and relations from [2] to repurpose potential therapies.
 
@@ -28,10 +29,10 @@ Data license: TBD
 
 Website or github URL: 
 
-Contact name and email: Jim McCusker (mccusj2@rpi.edu
-
-
 # Project name: Identifying and Prioritizing Association Factors for Coronavirus Infections Using Information Mined from the Literature
+
+Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
+
 Description: Computable knowledge extracted from the literature using machine reading can help researchers best understand and leverage the unprecedented volume of information gathered about the novel coronavirus.  We hypothesize that machine interpretation techniques can be used to build graphical models of related concepts, with highly-connected nodes suggesting potentially plausible biological actors.  We introduce a new resource, derived from the Semantic MEDLINE database (SemMedDB), reflecting documents also in the COVID-19 corpus. SemMedDB contains concept-relation-concept semantic triples, or predications. After extracting ~106K semantic predications, we imported these into a network and applied network centrality metrics (degree, closeness, betweenness) to identify and substantiate association factors related to COVID-19 for biological plausibility. Filtering the nodes by semantic type to search for drugs, drug targets, biomarkers, or comorbidities associated with complications, we were able to recapitulate agents already in randomized controlled trials for preventing or treating COVID-19 infections, comorbidities associated with lethal complications, many of which made sense upon further inspection. This guilt-by-association analysis demonstrates the value of the information revealed as computable knowledge by machine reading software.
 
 Data format(s): RDF/XML, SQL, including Cytoscape-compatible formats (*.tsv, *.SIF)
@@ -40,11 +41,9 @@ Data license: TBD
 
 Website or github URL: https://github.com/kingfish777/COVID19 still a mess. See the .cys file for a cytoscape-friendly version and the .xls spreadsheet for preliminary results. I will be uploading other formats, including the processing pipeline, and pointing to a more ambitious follow-up project applying computable knowledge derived using various machine reading frameworks of the COVID-19 corpus to support several practical use cases.
 
-Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
+# Project name: ?
 
-
-
-# Project name: (Tomáš Kliegr and Gollam Rabby?)
+Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, gollam rabby <rabby2186@gmail.com> 
 
 Description: Tools for extracting associations from knowledge graphs and transaction data
 Presentation: https://docs.google.com/presentation/d/1eX9eTb0C8roy7pYK8li3V5YcWhFByN6is6hz_b62AcA/edit#slide=id.p 
@@ -58,10 +57,9 @@ Website or github URL:
 - Demo of our web-based self-service  EasyMiner tool for learning rules from single CSVs.
 - Demo of our web-based self-service  RDFRules tool for learning rules from RDF KGs.
 
-Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, gollam rabby <rabby2186@gmail.com> 
+# Project name: COVID-KG
 
-
-# Project name: COVID-KG (Gilles Vandewiele & Bram Steenwinckel)
+Contact name and email: Gilles Vandewiele <gilles.vandewiele@ugent.be>, Bram Steenwinckel <bram.steenwickel@ugent.be> 
 
 Description: Transform JSONs & CSV into RDF to create a Knowledge Graph that contains at least the same information as the original dataset, but with extra knowledge in addition in order to facilitate analysis of other researchers.
 
@@ -71,10 +69,9 @@ Data license: TBD, as open as possible.
 
 Website or github URL: http://github.com/GillesVandewiele/COVID-KG/ & https://www.kaggle.com/group16/covid19-literature-knowledge-graph 
 
-Contact name and email: gilles.vandewiele@ugent.be, bram.steenwickel@ugent.be 
+# Project name: ?
 
-
-# Project name: (Jin-Dong Kim?)
+Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
 
 Description: 
 
@@ -84,12 +81,11 @@ Data format(s):
 Data license: 
 
 Website or github URL: 
-
-Contact name and email: 
-
 
 # Project name: (James Malone?)
 
+Contact name and email: James Malone <james@scibite.com>
+
 Description: 
 
 Data format(s): 
@@ -98,10 +94,9 @@ Data license:
 
 Website or github URL: 
 
-Contact name and email: 
-
-
 # Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
+
+Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
 
 Description: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG) is an RDF dataset describing named entities identified in the scholarly articles of the COVID-19 Open Research Dataset (CORD-19).  CORD19-NEKG is an initiative of the Wimmics team. RDF files are generated using Morph-xR2RML, an implementation of the xR2RML mapping language.
 
@@ -113,10 +108,9 @@ Website or github URL: https://github.com/Wimmics/cord19-nekg
 Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
 SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
 
-Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
+# Project name: CovidChallenge? (provisional)
 
-
-# Project name: (CovidChallenge? (provisional) )
+Contact name and email: Victor Mireles victor.mireles@semantic-web.com 
 
 Description:  RDFizing several annotations on the Cord19 dataset (kaggle’s paper) that are around in different vocabularies. Current vocabularies: gene ontology, ChEBI, human phenotype ontology, MeSH disease.  
 
@@ -125,6 +119,3 @@ Data format(s): RDF
 Data license: Coming soon 
 
 Website or github URL:   Coming soon
-
-Contact name and email: Victor Mireles victor.mireles@semantic-web.com 
-
