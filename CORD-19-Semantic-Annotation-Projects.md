@@ -2,7 +2,7 @@ This page lists all known projects that are doing semantic annotation of the [CO
 
 Discussion of this work is on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and teleconference minutes are posted there.
 
-# Project name: CORD-19-on-FHIR
+## Project name: CORD-19-on-FHIR
 
 Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
 
@@ -15,10 +15,11 @@ Data license: Our annotations are CC0 licensed.
 
 Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
 
+Slides: 
 
-# Project name: CORD-ReDrugS (Jim McCusker)
+## Project name: CORD-ReDrugS 
 
-Contact name and email: Jim McCusker (mccusj2@rpi.edu
+Contact name and email: Jim McCusker <mccusj2@rpi.edu>
 
 Description: Enhance ReDrugS [1] to use extracted entities and relations from [2] to repurpose potential therapies.
 
@@ -31,7 +32,9 @@ Data license: TBD
 
 Website or github URL: 
 
-# Project name: Identifying and Prioritizing Association Factors for Coronavirus Infections Using Information Mined from the Literature
+Slides: 
+
+## Project name: Identifying and Prioritizing Association Factors for Coronavirus Infections Using Information Mined from the Literature
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
 
@@ -43,9 +46,11 @@ Data license: TBD
 
 Website or github URL: https://github.com/kingfish777/COVID19 still a mess. See the .cys file for a cytoscape-friendly version and the .xls spreadsheet for preliminary results. I will be uploading other formats, including the processing pipeline, and pointing to a more ambitious follow-up project applying computable knowledge derived using various machine reading frameworks of the COVID-19 corpus to support several practical use cases.
 
-# Project name: ?
+Slides: 
 
-Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, gollam rabby <rabby2186@gmail.com> 
+## Project name: ? (Tomáš Kliegr and Gollam Rabby)
+
+Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, Gollam Rabby <rabby2186@gmail.com> 
 
 Description: Tools for extracting associations from knowledge graphs and transaction data
 Presentation: https://docs.google.com/presentation/d/1eX9eTb0C8roy7pYK8li3V5YcWhFByN6is6hz_b62AcA/edit#slide=id.p 
@@ -59,7 +64,9 @@ Website or github URL:
 - Demo of our web-based self-service  EasyMiner tool for learning rules from single CSVs.
 - Demo of our web-based self-service  RDFRules tool for learning rules from RDF KGs.
 
-# Project name: COVID-KG
+Slides: 
+
+## Project name: COVID-KG
 
 Contact name and email: Gilles Vandewiele <gilles.vandewiele@ugent.be>, Bram Steenwinckel <bram.steenwickel@ugent.be> 
 
@@ -71,7 +78,9 @@ Data license: TBD, as open as possible.
 
 Website or github URL: http://github.com/GillesVandewiele/COVID-KG/ & https://www.kaggle.com/group16/covid19-literature-knowledge-graph 
 
-# Project name: ?
+Slides: 
+
+## Project name: ? (Jin-Dong Kim)
 
 Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
 
@@ -79,12 +88,13 @@ Description:
 
 Data format(s): 
 
-
 Data license: 
 
 Website or github URL: 
 
-# Project name: (James Malone?)
+Slides: 
+
+## Project name: ? (James Malone)
 
 Contact name and email: James Malone <james@scibite.com>
 
@@ -96,7 +106,9 @@ Data license:
 
 Website or github URL: 
 
-# Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
+Slides:
+
+## Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
 
 Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
 
@@ -110,7 +122,9 @@ Website or github URL: https://github.com/Wimmics/cord19-nekg
 Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
 SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
 
-# Project name: CovidChallenge? (provisional)
+Slides:
+
+## Project name: CovidChallenge? (provisional)
 
 Contact name and email: Victor Mireles victor.mireles@semantic-web.com 
 
@@ -121,3 +135,5 @@ Data format(s): RDF
 Data license: Coming soon 
 
 Website or github URL:   Coming soon
+
+Slides:
