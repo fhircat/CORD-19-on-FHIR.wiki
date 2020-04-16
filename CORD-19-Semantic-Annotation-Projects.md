@@ -15,7 +15,7 @@ Data license: Our annotations are CC0 licensed.
 
 Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
 
-Slides: 
+Slides: https://lists.w3.org/Archives/Public/www-archive/2020Apr/att-0002/CORD-19-on-FHIR-2020-0-31.pdf
 
 ## Project name: CORD-ReDrugS 
 
