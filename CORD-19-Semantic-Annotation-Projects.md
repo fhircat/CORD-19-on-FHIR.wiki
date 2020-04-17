@@ -34,7 +34,7 @@ Website or github URL:
 
 Slides: 
 
-## Project name: Identifying and Prioritizing Association Factors for Coronavirus Infections Using Information Mined from the Literature
+## Project name: CORD-SEMANTICTRIPLES
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
 
