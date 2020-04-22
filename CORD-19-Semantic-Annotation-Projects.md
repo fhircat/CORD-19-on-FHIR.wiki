@@ -82,19 +82,19 @@ Website or github URL: http://github.com/GillesVandewiele/COVID-KG/ & https://ww
 
 Slides: 
 
-## Project name: ? (Jin-Dong Kim)
+## Project name: Covid19-pubannotation
 
 Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
 
-Description: 
+Description: PubAnnotation is a repository of text annotations, especially those made to literature of life sciences, e.g., PubMed or PMC articles. If one has such annotations, they can be registered in PubAnnotation. When annotations are registered, PubAnnotation aligns them to the canonical text that is taken from PubMed and PMC, which means all the annotations in PubAnnotation are linked to each other through canonical texts. It is a new way of publishing or sharing text annotations using recent web technology: annotations will become accessible and searchable through standard web protocol, e.g., REST API.
 
 Data format(s): 
 
 Data license: 
 
-Website or github URL: 
+Website or github URL: http://pubannotation.org/
 
-Slides: 
+Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
 
 ## Project name: ? (James Malone)
 
