@@ -10,3 +10,5 @@
 * PICO+: https://colloquium2019.cochrane.org/abstracts/pico-extending-cochrane-pico-patient-intervention-comparison-outcome-ontology-encompass
 * Building a COVID-19 Knowledge Graph https://douroucouli.wordpress.com/2020/04/06/building-a-covid-19-knowledge-graph/
 * WHO COVID-19 Rapid Version CRF semantic data model https://github.com/FAIRDataTeam/WHO-COVID-CRF
+* BioBERT: a pre-trained biomedical language representation model for biomedical text mining https://github.com/naver/biobert-pretrained
+* BioBERT: a pre-trained biomedical language representation model for biomedical text mining https://arxiv.org/pdf/1901.08746v1.pdf
