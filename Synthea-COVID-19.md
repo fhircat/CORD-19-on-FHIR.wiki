@@ -1,5 +1,5 @@
 
-## what procedures were used as interventions during the clinical course of VOVID-19?
+## what procedures have been used as interventions during the clinical course of COVID-19?
 
 ```sparql
 PREFIX fhir: <http://hl7.org/fhir/>
