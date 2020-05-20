@@ -4,31 +4,31 @@
 ### CQL Definitiion
 
 ```cql
-library VentilationTherapyPerformedforCOVID19Patients version 0.1
+library "VentilationTherapyPerformedforCOVID19Patients" version '1.0.0'
 
-using FHIR version '4.1'
+using QUICK
 
-code "COVID-19": "840539006" from "SNOMED" display "COVID-19"
-code "Ventilation Therapy": "26763009" from "SNOMED" display "Ventilation Therapy"
+codesystem "SNOMED CT": 'http://snomed.info/sct'
+
+code "COVID 19": '840539006' from "SNOMED CT" display 'COVID 19'
+code "Ventilation Therapy": '26763009' from "SNOMED CT" display 'Ventilation Therapy'
+
+parameter "Measurement Period" Interval<DateTime>
+
+context Patient
 
 
-Context Patient
-
-
-define "Has COVID-19":
-	exists (["Condition": "COVID-19"])
+define "Has COVID 19":
+	exists (["Condition": "COVID 19"] covid
+	where covid.onsetDateTime after start of "Measurement Period")
 	
-define "Ventilation Therapy Performed"	
-	exists (["Procedure": "Ventilation Therapy"])
-	
-define "Ventilation Therapy Performed for COVID-19 Patients"
-	"Has COVID-19" as covid
-	and "Ventilation Therapy Performed" as vt
-	where vt.performedPeriod starts on or after covid.onsetDateTime
-	      and ends on or before covid.abatementDateTime
-
-
-
+define "Ventilation Therapy Performed":
+	exists(["Procedure": "Ventilation Therapy"] vt
+	where vt.performedPeriod overlaps after "Measurement Period")
+		
+define "Ventilation Therapy Performed for COVID 19 Patients":
+           "Has COVID 19"
+	and  "Ventilation Therapy Performed"
 ```
 
 ### SPARQL Query
