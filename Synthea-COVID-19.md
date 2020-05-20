@@ -1,5 +1,35 @@
 
-## What procedures have been used as interventions during the clinical course of COVID-19 of patients?
+## How many COVID-19 of patients used the ventilation therapy?
+
+### CQL Definitiion
+
+```cql
+library VentilationTherapyPerformedforCOVID19Patients version 0.1
+
+using FHIR version '4.1'
+
+code "COVID-19": "840539006" from "SNOMED" display "COVID-19"
+code "Ventilation Therapy": "26763009" from "SNOMED" display "Ventilation Therapy"
+
+
+Context Patient
+
+
+define "Has COVID-19":
+	exists (["Condition": "COVID-19"])
+	
+define "Ventilation Therapy Performed"	
+	exists (["Procedure": "Ventilation Therapy"])
+	
+define "Ventilation Therapy Performed for COVID-19 Patients"
+	"Has COVID-19" as covid
+	and "Ventilation Therapy Performed" as vt
+	where vt.performedPeriod starts on or after covid.onsetDateTime
+	      and ends on or before covid.abatementDateTime
+
+
+
+```
 
 ```sparql
 PREFIX fhir: <http://hl7.org/fhir/>
