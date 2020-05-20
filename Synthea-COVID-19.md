@@ -31,6 +31,8 @@ define "Ventilation Therapy Performed for COVID-19 Patients"
 
 ```
 
+### SPARQL Query
+
 ```sparql
 PREFIX fhir: <http://hl7.org/fhir/>
 select distinct ?patient ?pcodingSystem ?pcodingCode ?pcodingDisplay ?pstart ?pend where {
@@ -45,6 +47,8 @@ select distinct ?patient ?pcodingSystem ?pcodingCode ?pcodingDisplay ?pstart ?pe
         fhir:Coding.display [fhir:value ?pcodingDisplay];
         ]
     ].   
+    FILTER (?pcodingCode = "26763009")
+
     ?procedure fhir:Procedure.performedPeriod [
         fhir:Period.start [fhir:value ?pstart; ];
         fhir:Period.end   [fhir:value ?pend; ] ;
