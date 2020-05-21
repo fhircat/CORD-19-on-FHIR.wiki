@@ -118,7 +118,7 @@ Description: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG) is an RDF data
 
 Data format(s): RDF Turtle
 
-Data license: CORD19 license for the part of the dataset which is just an RDF version of CORD19 metadata, Open Data Commons Attribution License (http://opendatacommons.org/licenses/by/1.0) for the annotations that we produced.
+Data license: CORD19 license for the part of the dataset which is just an RDF version of CORD19 metadata, Open Data Commons Attribution License (https://opendatacommons.org/licenses/by/index.html) for the annotations that we produced.
 
 Website or github URL: https://github.com/Wimmics/cord19-nekg
 Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
