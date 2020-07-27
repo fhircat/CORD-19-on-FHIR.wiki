@@ -55,6 +55,13 @@ MATCH (origin:Gene {id: row.startId})
 MATCH (destination:Gene {id: row.endId})
 MERGE (origin)-[:COOCCURRENCE {count: toInteger(row.count)}]->(destination);
 
+//load disease-disease cooccurrence relationships
+WITH "https://raw.githubusercontent.com/fhircat/CORD-19-on-FHIR/master/cooccurrence/" AS base
+WITH base + "query-result-disease-disease-count-11.csv" AS uri
+LOAD CSV WITH HEADERS FROM uri AS row
+MATCH (origin:Disease {id: row.startId})
+MATCH (destination:Disease {id: row.endId})
+MERGE (origin)-[:COOCCURRENCE {count: toInteger(row.count)}]->(destination);
 
 ```
 
